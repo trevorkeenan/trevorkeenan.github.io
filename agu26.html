@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+		<!-- User defined head content such as meta tags and encoding options -->
+		
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		
+		<link rel="stylesheet" type="text/css" media="screen" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css" />
+		
+		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/styles_tk.css" />
+		<link rel="stylesheet" type="text/css" media="print" href="stylesheets/print.css" />
+		<link rel="stylesheet" type="text/css" media="handheld" href="stylesheets/mobile.css" />
+		<link rel="stylesheet" type="text/css" media="all" href="stylesheets/colourtag-page0tk.css" />
+		<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script> <!-- Load jQuery 1.7 here, for theme options that may need it. -->
+		<script charset="utf-8">RwSet = { pathto: "stylesheets/javascript.js", baseurl: "https://trevorkeenan.github.io/" };</script>
+		<script type="text/javascript" src="stylesheets/nimblehost.js"></script>
+		<script type="text/javascript" src="stylesheets/javascript.js"></script> <!-- RapidWeaver javascript functions -->
+		<!-- Style variations - these are set up in the Theme.plist -->
+		<!-- <link rel="stylesheet" type="text/css" media="screen" href="stylesheets/image23.css" /> -->
+		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/headerimage.css" />
+		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/upperHeader300px.css" />
+		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/lowerHeader300px.css" />
+		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/iPad.css" />
+		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/iPhoneHideHeaderImage.css" />
+		<script type="text/javascript" src="stylesheets/jquery.fancyzoom.js"></script>
+		<script type="text/javascript" src="stylesheets/jquery.cycle.min.js"></script>
+		<script type="text/javascript" src="assets/site-navigation.js" defer></script>
+		
+		<link rel="stylesheet" type="text/css" media="all" href="stylesheets/iPhone.css" />
+		
+		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/sidebar/hide.css" />
+		
+		<!-- User defined styles -->
+<style>
+.agu26{--blue:#466B9E;--ink:#2f3540;--muted:#5f6670;--line:#cdd1d6;--card:#f8f8f6;--green:#4d7a55;--amber:#9a6224;--gold:#FDB515;
+  text-shadow:none;color:var(--ink);font-variant-numeric:tabular-nums;padding-top:10px;padding-bottom:10px}
+.agu26 a{color:var(--blue)}
+.agu26 .agu-hero{display:flex;gap:28px;align-items:flex-start;justify-content:space-between;margin:4px 0 18px}
+.agu26 .agu-kicker{margin:0 0 6px;font-size:.8em;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.agu26 .agu-h{margin:0 0 10px;font-size:1.75em;line-height:1.2;color:var(--blue)}
+.agu26 .agu-lede{margin:0 0 14px;line-height:1.5;max-width:40em}
+.agu26 .agu-stats{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:0}
+.agu26 .agu-stats li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.9em}
+.agu26 .agu-stats b{color:var(--blue)}
+.agu26 .agu-actions{display:flex;flex-wrap:wrap;gap:10px}
+.agu26 .agu-btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:.92em;cursor:pointer;
+  background:var(--blue);color:#fff;border:1px solid var(--blue);border-radius:6px;padding:8px 14px}
+.agu26 .agu-btn:hover{background:#3a5a86}
+.agu26 .agu-btn-ghost{background:transparent;color:var(--blue)}
+.agu26 .agu-btn-ghost:hover{background:#fff}
+.agu26 .agu-qr{flex:0 0 170px;margin:0;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 10px 8px}
+.agu26 .agu-qr-svg{width:150px;height:150px;display:block;margin:0 auto 6px}
+.agu26 .agu-qr figcaption{font-size:.78em;line-height:1.35;color:var(--muted)}
+.agu26 .agu-qr figcaption b{color:var(--ink)}
+.agu26 .agu-days{position:sticky;top:0;z-index:5;display:flex;gap:6px;flex-wrap:wrap;background:#e4e4e4;padding:8px 0;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.agu26 .agu-daychip{flex:1 1 0;min-width:56px;text-align:center;text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 4px;font-size:.92em;color:var(--ink)!important}
+.agu26 .agu-daychip span{font-weight:bold}
+.agu26 .agu-daychip.agu-today{background:var(--blue);border-color:var(--blue);color:#fff!important}
+.agu26 .agu-nowbar{margin:6px 0 0;padding:8px 12px;border-radius:6px;background:#fff6dd;border:1px solid #ecd28c;font-size:.92em}
+.agu26 .agu-day,.agu26 .agu-block{scroll-margin-top:60px;margin-top:22px}
+.agu26 .agu-dayhead{font-size:1.2em;margin:0 0 10px;color:var(--ink);border-bottom:2px solid var(--blue);padding-bottom:4px}
+.agu26 .agu-daycount{font-size:.72em;font-weight:normal;color:var(--muted);margin-left:6px}
+.agu26 .agu-item{display:grid;grid-template-columns:128px 1fr auto;gap:14px;align-items:start;background:var(--card);
+  border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:6px;padding:12px 14px;margin:0 0 10px}
+.agu26 .agu-poster{border-left-color:var(--green)}
+.agu26 .agu-townhall{border-left-color:var(--amber)}
+.agu26 .agu-session{background:#eeeeec;border-left-color:#8a96a6;padding:8px 14px}
+.agu26 .agu-time{font-weight:bold;font-size:.95em;line-height:1.3;padding-top:2px}
+.agu26 .agu-t1{display:block;white-space:nowrap}
+.agu26 .agu-t2{display:block;font-weight:normal;color:var(--muted);font-size:.92em;white-space:nowrap}
+.agu26 .agu-session .agu-title{font-weight:normal;font-size:.95em;margin-bottom:2px}
+.agu26 .agu-conv{margin:0;font-size:.82em;color:var(--muted)}
+.agu26 .agu-status{display:block;font-weight:normal;font-size:.8em;margin-top:6px}
+.agu26 .agu-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:4px}
+.agu26 .agu-badge{font-size:.72em;letter-spacing:.04em;text-transform:uppercase;font-weight:bold;color:#fff;background:var(--blue);border-radius:4px;padding:2px 7px}
+.agu26 .agu-poster .agu-badge{background:var(--green)}
+.agu26 .agu-townhall .agu-badge{background:var(--amber)}
+.agu26 .agu-session .agu-badge{background:transparent;color:#56606d;border:1px solid #8a96a6}
+.agu26 .agu-pill{font-size:.72em;font-weight:bold;border-radius:4px;padding:2px 7px}
+.agu26 .agu-invited{background:var(--gold);color:#3a2a00}
+.agu26 .agu-code{font-size:.78em;color:var(--muted)}
+.agu26 .agu-title{display:block;font-weight:bold;line-height:1.35;text-decoration:none;margin-bottom:6px}
+.agu26 .agu-title:hover{text-decoration:underline}
+.agu26 .agu-note-line{margin:-2px 0 6px;font-size:.9em;color:var(--muted)}
+.agu26 .agu-who{display:flex;align-items:center;gap:10px;font-size:.92em;line-height:1.35}
+.agu26 .agu-avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:0 0 40px;background:#cfd6df}
+.agu26 .agu-initials{display:inline-flex;align-items:center;justify-content:center;font-weight:bold;font-size:.85em;color:#fff;background:#7f8ea3}
+.agu26 .agu-where{color:var(--muted);font-size:.95em}
+.agu26 .agu-muted{color:var(--muted)}
+.agu26 .agu-cal{display:inline-flex;align-items:center;gap:5px;font:inherit;font-size:.8em;cursor:pointer;color:var(--blue);
+  background:#fff;border:1px solid var(--line);border-radius:6px;padding:5px 8px;white-space:nowrap}
+.agu26 .agu-cal:hover{border-color:var(--blue)}
+.agu26 .agu-item.agu-live{border-color:#d9a400;border-left-color:#d9a400;background:#fffaf0;box-shadow:0 0 0 2px rgba(217,164,0,.25)}
+.agu26 .agu-item.agu-live .agu-status{color:#8a5a00;font-weight:bold}
+.agu26 .agu-item.agu-next .agu-status{color:var(--blue);font-weight:bold}
+.agu26 .agu-item.agu-past{opacity:.55}
+.agu26 .agu-sess-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:12px}
+.agu26 .agu-sess{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px}
+.agu26 .agu-sess-title{font-weight:bold;margin:0 0 4px;line-height:1.35}
+.agu26 .agu-sess-conv{font-size:.88em;color:var(--muted);margin:0 0 8px}
+.agu26 .agu-sess ul{margin:0;padding-left:18px;font-size:.88em;line-height:1.5}
+.agu26 .agu-collab-list{list-style:none;padding:0;margin:0}
+.agu26 .agu-collab-list li{padding:8px 0;border-bottom:1px solid var(--line);line-height:1.4;font-size:.92em}
+.agu26 .agu-collab-list a{font-weight:bold;text-decoration:none}
+.agu26 .agu-collab-when{display:block;font-size:.85em;font-weight:bold;color:var(--muted)}
+.agu26 .agu-print-sess{display:none}
+.agu26 .agu-foot{margin-top:24px;font-size:.85em;color:var(--muted);line-height:1.5}
+@media (max-width:760px){
+  .agu26 .agu-qr{display:none}
+  .agu26 .agu-h{font-size:1.45em}
+  .agu26 .agu-item{grid-template-columns:1fr auto;gap:4px 10px;padding:11px 12px}
+  .agu26 .agu-time{grid-column:1;grid-row:1}
+  .agu26 .agu-cal{grid-column:2;grid-row:1}
+  .agu26 .agu-body{grid-column:1 / -1}
+  .agu26 .agu-status{display:inline;margin:0 0 0 8px}
+  .agu26 .agu-t1,.agu26 .agu-t2{display:inline}
+  .agu26 .agu-t2{margin-left:4px}
+  .agu26 .agu-days{gap:4px;flex-wrap:nowrap}
+  .agu26 .agu-daychip{min-width:0;padding:6px 1px;font-size:.82em}
+  .agu26 .agu-sess-grid{grid-template-columns:1fr}
+}
+@media print{
+  @page{size:letter;margin:9mm 11mm}
+  body{background:#fff!important}
+  #pageTopWrapper,.headerImage,#mobileMenuTabWrapper,#menuWrapper,#footerWrapper,#breadcrumbWrapper,#EC7TopShadow,#EC7Wrapper,#EC7BottomShadow,#topWrapper,
+  .agu26 .agu-actions,.agu26 .agu-days,.agu26 .agu-nowbar,.agu26 .agu-cal,.agu26 .agu-avatar,.agu26 .agu-collab,.agu26 .agu-stats,
+  .agu26 .agu-session,.agu26 .agu-status,.agu26 .agu-note-line,.agu26 .agu-daycount,.agu26 .agu-sess-conv,.agu26 #agu-sessions,.agu26 .agu-foot{display:none!important}
+  .agu26 .agu-print-sess{display:block;margin-top:6px}
+  .agu26 .agu-print-sess p{margin:0 0 2px;font-size:8.2pt;line-height:1.3}
+  #mainWrapper{width:auto!important}
+  #contentWrapper{width:auto!important;float:none!important;border:0!important;box-shadow:none!important;background:#fff!important;margin:0!important}
+  #content{padding:0!important}
+  .agu26{padding:0!important;max-width:none!important;font-family:Optima,"Lucida Grande","Lucida Sans Unicode",sans-serif;font-size:9pt;color:#1f2a36}
+  .agu26 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .agu26 .agu-hero{margin:0 0 2px;gap:14px;align-items:center}
+  .agu26 .agu-kicker{font-size:7.5pt;margin-bottom:2px}
+  .agu26 .agu-h{font-size:17pt;margin-bottom:3px}
+  .agu26 .agu-lede{font-size:8.6pt;line-height:1.32;margin:0}
+  .agu26 .agu-qr{display:block!important;flex:0 0 100px;padding:0;border:0}
+  .agu26 .agu-qr-svg{width:92px;height:92px;margin-bottom:2px}
+  .agu26 .agu-qr figcaption{font-size:6.5pt}
+  .agu26 .agu-day,.agu26 .agu-block{margin-top:4px}
+  .agu26 .agu-dayhead{font-size:10.5pt;margin-bottom:3px;padding-bottom:1px;border-bottom-width:1.5px;break-after:avoid}
+  .agu26 .agu-item{grid-template-columns:64px 1fr;gap:6px;padding:1px 0 1px 6px;margin:0 0 2px;border:0;border-left:3px solid var(--blue);border-radius:0;
+    background:#fff!important;box-shadow:none!important;opacity:1!important;break-inside:avoid}
+  .agu26 .agu-poster,.agu26 .agu-poster.agu-live{border-left-color:var(--green)!important}
+  .agu26 .agu-talk.agu-live{border-left-color:var(--blue)!important}
+  .agu26 .agu-townhall,.agu26 .agu-townhall.agu-live{border-left-color:var(--amber)!important}
+  .agu26 .agu-time{font-size:8.5pt;padding-top:0}
+  .agu26 .agu-t1,.agu26 .agu-t2{display:block;font-size:8pt;line-height:1.25}
+  .agu26 .agu-meta{display:inline-flex;margin:0 4px 0 0;vertical-align:1px}
+  .agu26 .agu-badge,.agu26 .agu-pill{font-size:6pt;padding:0 3px}
+  .agu26 .agu-code{display:none}
+  .agu26 .agu-title{display:inline;margin:0;font-size:9pt;color:#1f2a36!important}
+  .agu26 .agu-who{display:block;font-size:8.3pt;margin-top:1px}
+  .agu26 .agu-who br{display:none}
+  .agu26 .agu-where::before{content:" \00b7  "}
+  .agu26 .agu-sess-grid{display:block}
+  .agu26 .agu-sess{background:#fff;border:0;padding:0;margin:0 0 4px}
+  .agu26 .agu-sess-title{font-size:8.8pt;margin:0}
+  .agu26 .agu-sess ul{list-style:none;padding:0;font-size:8pt;line-height:1.35}
+  .agu26 .agu-sess li{display:inline}
+  .agu26 .agu-sess li+li::before{content:"  |  "}
+  .agu26 .agu-foot{margin-top:6px;font-size:7pt}
+  .agu26 a{text-decoration:none}
+}
+</style>
+
+		
+		<!-- User defined javascript -->
+		
+		<!-- Third party plugin header -->
+		
+		<!-- User defined header -->
+		<!--[if IE 7]>
+			<link rel="stylesheet" type="text/css" media="all" href="rw_common/themes/Qube/css/ie7.css" />
+		<![endif]-->
+		<!--[if IE 6]>
+			<link rel="stylesheet" type="text/css" media="all" href="rw_common/themes/Qube/css/ie6.css" />
+		<![endif]-->
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DXJ7N8LZEX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DXJ7N8LZEX');
+</script>
+
+<title>Q.E.D. Lab at AGU26 | Keenan Group</title>
+<meta name="description" content="Talks, posters, sessions and a town hall from the Keenan Group (UC Berkeley and Berkeley Lab) at AGU26, San Francisco, 7–11 December 2026.">
+<link rel="canonical" href="https://www.keenangroup.info/agu26.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.keenangroup.info/agu26.html">
+<meta property="og:title" content="The Q.E.D. Lab at AGU26">
+<meta property="og:description" content="7 talks, 6 posters, 4 convened sessions and an AmeriFlux town hall. Full schedule with rooms and calendar links.">
+<meta property="og:image" content="https://www.keenangroup.info/images/agu26-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../images/me.png">
+<link rel="apple-touch-icon" type="image/png" href="../images/me.png">
+
+</head>
+	<body>
+	<div id="pageTopWrapper">
+		<div id="EC1Wrapper">
+			<div id="extraContainer1"></div>
+		</div>
+		<div class="clearer"></div>
+		<div id="EC1Shadow"></div>
+		<div class="clearer"></div>
+	</div>
+	<div class="clearer"></div>
+	<div id="container"><!-- Start container -->
+		<div id="mainWrapper">
+			<div id="topWrapper">	
+				<div id="logoTitle"><!-- Start logo and title container -->
+					<div id="logo">
+						<a href="https://trevorkeenan.github.io"></a>
+					</div>
+					<div id="titleSlogan">
+						<div id="title"><h1>The Quantitative Ecosystem Dynamics Lab</h1></div>
+
+						<div id="slogan"><h2>UC Berkeley: Dept. of Environmental Science, Policy and Management</h2></div>
+
+						<div id="slogan"><h2>Berkeley National Lab: Climate and Ecosystem Sciences Division</h2></div>
+
+
+					</div>
+				</div><!-- End logo and title container -->
+			</div>
+			<div class="clearer"></div>
+			<div class="headerImage upperHeader">
+				<div id="extraContainer2"></div>
+			</div>
+			<div class="clearer"></div>
+			<div id="mobileMenuTabWrapper">
+				<div id="mobileMenuTab">Navigation</div>
+			</div>
+			<div class="clearer"></div>
+			<div id="menuWrapper">
+				<div id="menu">
+				<ul>
+					<li><a href="index.html" rel="">home</a></li>
+					<li><a href="research.html" rel="">research</a>
+							<ul>
+							<li><a href="research.html#VegDynamics">- Vegetation Dynamics </a>
+							</li>
+							<li><a href="research.html#CarbonClimate">- Carbon and Climate </a>
+							</li>
+							<li><a href="research.html#EcosystemFunction">- Ecosystem Function </a>
+							</li>
+							<li><a href="research.html#EcoTraits">- Ecological Traits </a>
+							</li>
+							</ul>
+						</li>				
+					<li><a href="currentProjects.html" rel="">current projects</a></li>
+					<li><a href="members.html" rel="">members</a></li>
+					<li class="nav-data-tools"><a href="data.html" rel="">data/tools</a>
+						<ul class="data-tools-submenu">
+						<li><a href="https://www.keenangroup.info/fluxnet-data-explorer/" rel="">FLUXNET Data Explorer</a></li>
+						<li><a href="fluxnet-paper.html" rel="">FLUXNET Authors</a></li>
+						<li><a href="global-data-products.html" rel="">Global Data Products</a></li>
+						<li><a href="data-processing-tools.html" rel="">Data Processing Tools</a></li>
+						</ul>
+					</li>
+					<li><a href="publications.html" rel="">publications</a>
+						<ul>
+        				<li><a href="publications.html#recent">- New results! </a></li>
+    	    			<li><a href="publications.html#sel_pubs">- Highlights </a></li>
+        				<li><a href="publications.html#full_list">- Full list </a></li>
+						</ul>
+					
+					</li>
+					<li><a href="journalClub.html" rel="">journal club</a></li>
+					<li><a href="join_us.html" rel="">join us</a></li>
+					</ul></div>
+				<div class="clearer"></div>
+			</div>
+			<div class="clearer"></div>
+			<div class="headerImage lowerHeader">
+				<div id="extraContainer3"></div>
+			</div>
+			<div class="clearer"></div>
+			<div id="topSidebarWrapper"></div><!-- Reserved space for placing sidebar above content -->
+			<div class="clearer"></div>
+			<div id="extraContainer4"></div>
+			<div class="clearer"></div>
+			<div id="contentWrapper"><!-- Start main content wrapper -->
+			<div id="content"><!-- Start content -->
+
+<div class="container agu26">
+  <section class="agu-hero">
+    <div class="agu-hero-text">
+      <p class="agu-kicker">AGU26 · San Francisco · 7–11 December 2026</p>
+      <h3 class="agu-h">The Q.E.D. Lab at AGU26</h3>
+      <p class="agu-lede">Ten of us are presenting at the Moscone Center this year: 7 talks, 6 posters,
+      an AmeriFlux town hall, and four sessions we are convening on agentic AI in Earth science,
+      nature-based climate solutions and FLUXNET synthesis. Come and say hello.</p>
+      <ul class="agu-stats">
+        <li><b>7</b> talks</li><li><b>6</b> posters</li><li><b>4</b> sessions convened</li><li><b>1</b> town hall</li>
+      </ul>
+      <div class="agu-actions">
+        <button type="button" id="agu-ics-all" class="agu-btn"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg> Add everything to my calendar</button>
+        <button type="button" id="agu-share" class="agu-btn agu-btn-ghost" hidden>Share this page</button>
+      </div>
+    </div>
+    <figure class="agu-qr">
+      <svg class="agu-qr-svg" viewBox="0 0 33 33" role="img" aria-label="QR code linking to this page" shape-rendering="crispEdges"><rect width="33" height="33" fill="#fff"/><path d="M2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM5,2h1v1h-1zM6,2h1v1h-1zM7,2h1v1h-1zM8,2h1v1h-1zM10,2h1v1h-1zM15,2h1v1h-1zM17,2h1v1h-1zM18,2h1v1h-1zM24,2h1v1h-1zM25,2h1v1h-1zM26,2h1v1h-1zM27,2h1v1h-1zM28,2h1v1h-1zM29,2h1v1h-1zM30,2h1v1h-1zM2,3h1v1h-1zM8,3h1v1h-1zM11,3h1v1h-1zM13,3h1v1h-1zM15,3h1v1h-1zM20,3h1v1h-1zM21,3h1v1h-1zM24,3h1v1h-1zM30,3h1v1h-1zM2,4h1v1h-1zM4,4h1v1h-1zM5,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM12,4h1v1h-1zM13,4h1v1h-1zM14,4h1v1h-1zM17,4h1v1h-1zM18,4h1v1h-1zM19,4h1v1h-1zM22,4h1v1h-1zM24,4h1v1h-1zM26,4h1v1h-1zM27,4h1v1h-1zM28,4h1v1h-1zM30,4h1v1h-1zM2,5h1v1h-1zM4,5h1v1h-1zM5,5h1v1h-1zM6,5h1v1h-1zM8,5h1v1h-1zM10,5h1v1h-1zM12,5h1v1h-1zM13,5h1v1h-1zM14,5h1v1h-1zM15,5h1v1h-1zM16,5h1v1h-1zM18,5h1v1h-1zM22,5h1v1h-1zM24,5h1v1h-1zM26,5h1v1h-1zM27,5h1v1h-1zM28,5h1v1h-1zM30,5h1v1h-1zM2,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM13,6h1v1h-1zM14,6h1v1h-1zM16,6h1v1h-1zM17,6h1v1h-1zM18,6h1v1h-1zM19,6h1v1h-1zM20,6h1v1h-1zM24,6h1v1h-1zM26,6h1v1h-1zM27,6h1v1h-1zM28,6h1v1h-1zM30,6h1v1h-1zM2,7h1v1h-1zM8,7h1v1h-1zM10,7h1v1h-1zM11,7h1v1h-1zM12,7h1v1h-1zM15,7h1v1h-1zM19,7h1v1h-1zM21,7h1v1h-1zM24,7h1v1h-1zM30,7h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM7,8h1v1h-1zM8,8h1v1h-1zM10,8h1v1h-1zM12,8h1v1h-1zM14,8h1v1h-1zM16,8h1v1h-1zM18,8h1v1h-1zM20,8h1v1h-1zM22,8h1v1h-1zM24,8h1v1h-1zM25,8h1v1h-1zM26,8h1v1h-1zM27,8h1v1h-1zM28,8h1v1h-1zM29,8h1v1h-1zM30,8h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM16,9h1v1h-1zM19,9h1v1h-1zM21,9h1v1h-1zM22,9h1v1h-1zM2,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM10,10h1v1h-1zM11,10h1v1h-1zM17,10h1v1h-1zM19,10h1v1h-1zM22,10h1v1h-1zM23,10h1v1h-1zM24,10h1v1h-1zM25,10h1v1h-1zM26,10h1v1h-1zM27,10h1v1h-1zM30,10h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM5,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM14,11h1v1h-1zM16,11h1v1h-1zM17,11h1v1h-1zM19,11h1v1h-1zM20,11h1v1h-1zM24,11h1v1h-1zM25,11h1v1h-1zM26,11h1v1h-1zM27,11h1v1h-1zM28,11h1v1h-1zM29,11h1v1h-1zM30,11h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM4,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM11,12h1v1h-1zM12,12h1v1h-1zM13,12h1v1h-1zM14,12h1v1h-1zM16,12h1v1h-1zM17,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM23,12h1v1h-1zM25,12h1v1h-1zM26,12h1v1h-1zM30,12h1v1h-1zM2,13h1v1h-1zM5,13h1v1h-1zM6,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM21,13h1v1h-1zM26,13h1v1h-1zM27,13h1v1h-1zM29,13h1v1h-1zM30,13h1v1h-1zM2,14h1v1h-1zM3,14h1v1h-1zM4,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM7,14h1v1h-1zM8,14h1v1h-1zM9,14h1v1h-1zM10,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM18,14h1v1h-1zM19,14h1v1h-1zM21,14h1v1h-1zM23,14h1v1h-1zM29,14h1v1h-1zM4,15h1v1h-1zM7,15h1v1h-1zM14,15h1v1h-1zM16,15h1v1h-1zM17,15h1v1h-1zM19,15h1v1h-1zM20,15h1v1h-1zM24,15h1v1h-1zM26,15h1v1h-1zM27,15h1v1h-1zM28,15h1v1h-1zM29,15h1v1h-1zM30,15h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM8,16h1v1h-1zM9,16h1v1h-1zM11,16h1v1h-1zM14,16h1v1h-1zM15,16h1v1h-1zM16,16h1v1h-1zM17,16h1v1h-1zM18,16h1v1h-1zM20,16h1v1h-1zM22,16h1v1h-1zM24,16h1v1h-1zM26,16h1v1h-1zM27,16h1v1h-1zM28,16h1v1h-1zM30,16h1v1h-1zM2,17h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM7,17h1v1h-1zM14,17h1v1h-1zM15,17h1v1h-1zM18,17h1v1h-1zM19,17h1v1h-1zM21,17h1v1h-1zM22,17h1v1h-1zM24,17h1v1h-1zM29,17h1v1h-1zM30,17h1v1h-1zM6,18h1v1h-1zM8,18h1v1h-1zM9,18h1v1h-1zM10,18h1v1h-1zM11,18h1v1h-1zM12,18h1v1h-1zM13,18h1v1h-1zM15,18h1v1h-1zM18,18h1v1h-1zM19,18h1v1h-1zM21,18h1v1h-1zM22,18h1v1h-1zM23,18h1v1h-1zM25,18h1v1h-1zM29,18h1v1h-1zM2,19h1v1h-1zM10,19h1v1h-1zM12,19h1v1h-1zM15,19h1v1h-1zM16,19h1v1h-1zM17,19h1v1h-1zM20,19h1v1h-1zM24,19h1v1h-1zM25,19h1v1h-1zM26,19h1v1h-1zM27,19h1v1h-1zM29,19h1v1h-1zM30,19h1v1h-1zM4,20h1v1h-1zM6,20h1v1h-1zM8,20h1v1h-1zM9,20h1v1h-1zM10,20h1v1h-1zM14,20h1v1h-1zM17,20h1v1h-1zM20,20h1v1h-1zM24,20h1v1h-1zM26,20h1v1h-1zM28,20h1v1h-1zM30,20h1v1h-1zM4,21h1v1h-1zM5,21h1v1h-1zM6,21h1v1h-1zM9,21h1v1h-1zM11,21h1v1h-1zM13,21h1v1h-1zM14,21h1v1h-1zM16,21h1v1h-1zM17,21h1v1h-1zM19,21h1v1h-1zM21,21h1v1h-1zM22,21h1v1h-1zM24,21h1v1h-1zM29,21h1v1h-1zM30,21h1v1h-1zM2,22h1v1h-1zM3,22h1v1h-1zM5,22h1v1h-1zM7,22h1v1h-1zM8,22h1v1h-1zM11,22h1v1h-1zM15,22h1v1h-1zM16,22h1v1h-1zM18,22h1v1h-1zM19,22h1v1h-1zM22,22h1v1h-1zM23,22h1v1h-1zM24,22h1v1h-1zM25,22h1v1h-1zM26,22h1v1h-1zM27,22h1v1h-1zM30,22h1v1h-1zM10,23h1v1h-1zM11,23h1v1h-1zM12,23h1v1h-1zM17,23h1v1h-1zM18,23h1v1h-1zM19,23h1v1h-1zM20,23h1v1h-1zM21,23h1v1h-1zM22,23h1v1h-1zM26,23h1v1h-1zM30,23h1v1h-1zM2,24h1v1h-1zM3,24h1v1h-1zM4,24h1v1h-1zM5,24h1v1h-1zM6,24h1v1h-1zM7,24h1v1h-1zM8,24h1v1h-1zM10,24h1v1h-1zM13,24h1v1h-1zM15,24h1v1h-1zM16,24h1v1h-1zM17,24h1v1h-1zM20,24h1v1h-1zM21,24h1v1h-1zM22,24h1v1h-1zM24,24h1v1h-1zM26,24h1v1h-1zM27,24h1v1h-1zM28,24h1v1h-1zM30,24h1v1h-1zM2,25h1v1h-1zM8,25h1v1h-1zM11,25h1v1h-1zM12,25h1v1h-1zM15,25h1v1h-1zM19,25h1v1h-1zM20,25h1v1h-1zM21,25h1v1h-1zM22,25h1v1h-1zM26,25h1v1h-1zM2,26h1v1h-1zM4,26h1v1h-1zM5,26h1v1h-1zM6,26h1v1h-1zM8,26h1v1h-1zM10,26h1v1h-1zM11,26h1v1h-1zM12,26h1v1h-1zM14,26h1v1h-1zM15,26h1v1h-1zM19,26h1v1h-1zM20,26h1v1h-1zM21,26h1v1h-1zM22,26h1v1h-1zM23,26h1v1h-1zM24,26h1v1h-1zM25,26h1v1h-1zM26,26h1v1h-1zM27,26h1v1h-1zM29,26h1v1h-1zM2,27h1v1h-1zM4,27h1v1h-1zM5,27h1v1h-1zM6,27h1v1h-1zM8,27h1v1h-1zM12,27h1v1h-1zM16,27h1v1h-1zM17,27h1v1h-1zM18,27h1v1h-1zM19,27h1v1h-1zM20,27h1v1h-1zM22,27h1v1h-1zM23,27h1v1h-1zM25,27h1v1h-1zM30,27h1v1h-1zM2,28h1v1h-1zM4,28h1v1h-1zM5,28h1v1h-1zM6,28h1v1h-1zM8,28h1v1h-1zM11,28h1v1h-1zM12,28h1v1h-1zM13,28h1v1h-1zM14,28h1v1h-1zM15,28h1v1h-1zM17,28h1v1h-1zM20,28h1v1h-1zM23,28h1v1h-1zM27,28h1v1h-1zM28,28h1v1h-1zM29,28h1v1h-1zM30,28h1v1h-1zM2,29h1v1h-1zM8,29h1v1h-1zM12,29h1v1h-1zM13,29h1v1h-1zM14,29h1v1h-1zM16,29h1v1h-1zM17,29h1v1h-1zM18,29h1v1h-1zM19,29h1v1h-1zM20,29h1v1h-1zM22,29h1v1h-1zM26,29h1v1h-1zM27,29h1v1h-1zM29,29h1v1h-1zM30,29h1v1h-1zM2,30h1v1h-1zM3,30h1v1h-1zM4,30h1v1h-1zM5,30h1v1h-1zM6,30h1v1h-1zM7,30h1v1h-1zM8,30h1v1h-1zM10,30h1v1h-1zM11,30h1v1h-1zM13,30h1v1h-1zM14,30h1v1h-1zM16,30h1v1h-1zM19,30h1v1h-1zM22,30h1v1h-1zM24,30h1v1h-1zM25,30h1v1h-1zM26,30h1v1h-1zM29,30h1v1h-1z" fill="#1f2a36"/></svg>
+      <figcaption>Scan for the live schedule<br><b>keenangroup.info/agu26</b></figcaption>
+    </figure>
+  </section>
+
+  <nav class="agu-days" aria-label="Jump to day"><a href="#agu-mon" class="agu-daychip" data-day="2026-12-07"><span>Mon</span> 7</a><a href="#agu-tue" class="agu-daychip" data-day="2026-12-08"><span>Tue</span> 8</a><a href="#agu-wed" class="agu-daychip" data-day="2026-12-09"><span>Wed</span> 9</a><a href="#agu-thu" class="agu-daychip" data-day="2026-12-10"><span>Thu</span> 10</a><a href="#agu-fri" class="agu-daychip" data-day="2026-12-11"><span>Fri</span> 11</a></nav>
+  <p class="agu-nowbar" id="agu-nowbar" hidden></p>
+
+  
+<section class="agu-day" id="agu-mon" data-day="2026-12-07">
+  <h4 class="agu-dayhead">Monday 7 December <span class="agu-daycount">2 presentations</span></h4>
+  
+<article class="agu-item agu-session" data-start="2026-12-07T08:30" data-end="2026-12-07T12:00"
+  data-cal-title="Session: Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions (Posters)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/283354" data-cal-code="GC11R">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">GC11R · Posters · Poster Hall, Moscone South (Hall ABC)</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/283354" target="_blank" rel="noopener">Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions</a>
+    <p class="agu-conv">Convened by Trevor Keenan with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-talk" data-start="2026-12-07T10:50" data-end="2026-12-07T11:00"
+  data-cal-title="Talk: GeoFoundation model embeddings improve carbon fluxes modeling at heterogeneous FLUXNET sites (Weijie Zhang)" data-cal-loc="Moscone West, Room 2016, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2093024" data-cal-code="IN12A-03">
+  <div class="agu-time"><span class="agu-t1">10:50 am</span><span class="agu-t2">– 11:00 am</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Talk</span><span class="agu-code">IN12A-03</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2093024" target="_blank" rel="noopener">GeoFoundation model embeddings improve carbon fluxes modeling at heterogeneous FLUXNET sites</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/weijie.png" alt="" loading="lazy" width="40" height="40"><span><strong>Weijie Zhang</strong><br><span class="agu-where">Moscone West, Room 2016</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: GeoFoundation model embeddings improve carbon fluxes modeling at heterogeneous FLUXNET sites" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-poster" data-start="2026-12-07T14:15" data-end="2026-12-07T17:45"
+  data-cal-title="Poster: Multiple cropping increases irrigation demand and water scarcity in Brazilian soy-maize systems (Sophie Ruehr)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), board 1905, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2076265" data-cal-code="H13U-1905">
+  <div class="agu-time"><span class="agu-t1">2:15 pm</span><span class="agu-t2">– 5:45 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Poster</span><span class="agu-pill agu-invited">Invited</span><span class="agu-code">H13U-1905</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2076265" target="_blank" rel="noopener">Multiple cropping increases irrigation demand and water scarcity in Brazilian soy-maize systems</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/sophie_headshot2.jpg" alt="" loading="lazy" width="40" height="40"><span><strong>Sophie Ruehr</strong><br><span class="agu-where">Poster Hall, Moscone South (Hall ABC), board 1905</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Multiple cropping increases irrigation demand and water scarcity in Brazilian soy-maize systems" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-session" data-start="2026-12-07T16:15" data-end="2026-12-07T17:45"
+  data-cal-title="Session: Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions (Oral session)" data-cal-loc="Moscone West, Room 2008, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/284243" data-cal-code="GC14B">
+  <div class="agu-time"><span class="agu-t1">4:15 pm</span><span class="agu-t2">– 5:45 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">GC14B · Oral session · Moscone West, Room 2008</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/284243" target="_blank" rel="noopener">Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions</a>
+    <p class="agu-conv">Convened by Trevor Keenan with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+</section>
+<section class="agu-day" id="agu-tue" data-day="2026-12-08">
+  <h4 class="agu-dayhead">Tuesday 8 December <span class="agu-daycount">1 presentation</span></h4>
+  
+<article class="agu-item agu-poster" data-start="2026-12-08T08:30" data-end="2026-12-08T12:00"
+  data-cal-title="Poster: Vertical structure reveals strong upper canopy drought stress (Wantong Li)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2075041" data-cal-code="B21F-VR9619">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Poster</span><span class="agu-code">B21F-VR9619</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2075041" target="_blank" rel="noopener">Vertical structure reveals strong upper canopy drought stress</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/wantong.png" alt="" loading="lazy" width="40" height="40"><span><strong>Wantong Li</strong><br><span class="agu-where">Poster Hall, Moscone South (Hall ABC)</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Vertical structure reveals strong upper canopy drought stress" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-session" data-start="2026-12-08T08:30" data-end="2026-12-08T12:00"
+  data-cal-title="Session: Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research (Posters)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/280552" data-cal-code="IN21C">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">IN21C · Posters · Poster Hall, Moscone South (Hall ABC)</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/280552" target="_blank" rel="noopener">Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research</a>
+    <p class="agu-conv">Convened by Trevor Keenan with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-session" data-start="2026-12-08T16:15" data-end="2026-12-08T17:45"
+  data-cal-title="Session: Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research (Oral session)" data-cal-loc="Moscone West, Room 2020, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285454" data-cal-code="IN24A">
+  <div class="agu-time"><span class="agu-t1">4:15 pm</span><span class="agu-t2">– 5:45 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">IN24A · Oral session · Moscone West, Room 2020</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285454" target="_blank" rel="noopener">Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research</a>
+    <p class="agu-conv">Convened by Trevor Keenan with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+</section>
+<section class="agu-day" id="agu-wed" data-day="2026-12-09">
+  <h4 class="agu-dayhead">Wednesday 9 December <span class="agu-daycount">6 presentations</span></h4>
+  
+<article class="agu-item agu-poster" data-start="2026-12-09T08:30" data-end="2026-12-09T12:00"
+  data-cal-title="Poster: Toward AI-Assisted Scientific Discovery for Coupled Earth System Models (Huiqi Wang)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), board 2102, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2096664" data-cal-code="IN31B-2102">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Poster</span><span class="agu-code">IN31B-2102</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2096664" target="_blank" rel="noopener">Toward AI-Assisted Scientific Discovery for Coupled Earth System Models</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/huiqi.png" alt="" loading="lazy" width="40" height="40"><span><strong>Huiqi Wang</strong><br><span class="agu-where">Poster Hall, Moscone South (Hall ABC), board 2102</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Toward AI-Assisted Scientific Discovery for Coupled Earth System Models" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-poster" data-start="2026-12-09T08:30" data-end="2026-12-09T12:00"
+  data-cal-title="Poster: Characterizing vegetation structure across Earth’s tropical forests (Wantong Li)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2075532" data-cal-code="B31O-VR9378">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Poster</span><span class="agu-code">B31O-VR9378</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2075532" target="_blank" rel="noopener">Characterizing vegetation structure across Earth’s tropical forests</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/wantong.png" alt="" loading="lazy" width="40" height="40"><span><strong>Wantong Li</strong><br><span class="agu-where">Poster Hall, Moscone South (Hall ABC)</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Characterizing vegetation structure across Earth’s tropical forests" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-session" data-start="2026-12-09T08:30" data-end="2026-12-09T12:00"
+  data-cal-title="Session: Accelerating Scientific Discovery in Earth System Science with Agentic AI (Posters)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/279909" data-cal-code="IN31B">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">IN31B · Posters · Poster Hall, Moscone South (Hall ABC)</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/279909" target="_blank" rel="noopener">Accelerating Scientific Discovery in Earth System Science with Agentic AI</a>
+    <p class="agu-conv">Convened by Huiqi Wang and Trevor Keenan with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Accelerating Scientific Discovery in Earth System Science with Agentic AI" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-talk" data-start="2026-12-09T11:00" data-end="2026-12-09T11:10"
+  data-cal-title="Talk: Modeling species- and ecoregion-resolved forest growth across California using multi-source biomass estimates (Lexie Gardner)" data-cal-loc="Moscone West, Room 3008, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2083744" data-cal-code="B32A-04">
+  <div class="agu-time"><span class="agu-t1">11:00 am</span><span class="agu-t2">– 11:10 am</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Talk</span><span class="agu-code">B32A-04</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2083744" target="_blank" rel="noopener">Modeling species- and ecoregion-resolved forest growth across California using multi-source biomass estimates</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/LexieGardner.jpg" alt="" loading="lazy" width="40" height="40"><span><strong>Lexie Gardner</strong><br><span class="agu-where">Moscone West, Room 3008</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Modeling species- and ecoregion-resolved forest growth across California using multi-source biomass estimates" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-townhall" data-start="2026-12-09T13:00" data-end="2026-12-09T14:00"
+  data-cal-title="Town hall: A New Era for Flux Science: Data, AI, and Community at AmeriFlux (Trevor Keenan)" data-cal-loc="Moscone West, Room 2005, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/282034" data-cal-code="TH33E">
+  <div class="agu-time"><span class="agu-t1">1:00 pm</span><span class="agu-t2">– 2:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Town hall</span><span class="agu-code">TH33E</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/282034" target="_blank" rel="noopener">A New Era for Flux Science: Data, AI, and Community at AmeriFlux</a>
+    <p class="agu-note-line">AmeriFlux town hall, featuring the Year of AI for Flux Science</p>
+    <div class="agu-who"><img class="agu-avatar" src="images/people/TrevorKeenan2.jpg" alt="" loading="lazy" width="40" height="40"><span><strong>Trevor Keenan</strong> <span class="agu-muted">(co-organizer)</span><br><span class="agu-where">Moscone West, Room 2005</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: A New Era for Flux Science: Data, AI, and Community at AmeriFlux" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-poster" data-start="2026-12-09T14:15" data-end="2026-12-09T17:45"
+  data-cal-title="Poster: Systematic Bias in Field-Based Tree Height Measurements: Implications for Biomass Estimation and Ecosystem Monitoring (Huiqi Wang)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), board 1817, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2097953" data-cal-code="B33F-1817">
+  <div class="agu-time"><span class="agu-t1">2:15 pm</span><span class="agu-t2">– 5:45 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Poster</span><span class="agu-code">B33F-1817</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2097953" target="_blank" rel="noopener">Systematic Bias in Field-Based Tree Height Measurements: Implications for Biomass Estimation and Ecosystem Monitoring</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/huiqi.png" alt="" loading="lazy" width="40" height="40"><span><strong>Huiqi Wang</strong><br><span class="agu-where">Poster Hall, Moscone South (Hall ABC), board 1817</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Systematic Bias in Field-Based Tree Height Measurements: Implications for Biomass Estimation and Ecosystem Monitoring" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-session" data-start="2026-12-09T14:15" data-end="2026-12-09T15:45"
+  data-cal-title="Session: Accelerating Scientific Discovery in Earth System Science with Agentic AI (Oral session)" data-cal-loc="Moscone West, Room 2020, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285449" data-cal-code="IN33A">
+  <div class="agu-time"><span class="agu-t1">2:15 pm</span><span class="agu-t2">– 3:45 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">IN33A · Oral session · Moscone West, Room 2020</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285449" target="_blank" rel="noopener">Accelerating Scientific Discovery in Earth System Science with Agentic AI</a>
+    <p class="agu-conv">Convened by Huiqi Wang and Trevor Keenan with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Accelerating Scientific Discovery in Earth System Science with Agentic AI" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-session" data-start="2026-12-09T16:15" data-end="2026-12-09T17:45"
+  data-cal-title="Session: Accelerating Scientific Discovery in Earth System Science with Agentic AI (Oral session)" data-cal-loc="Moscone West, Room 2020, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285450" data-cal-code="IN34A">
+  <div class="agu-time"><span class="agu-t1">4:15 pm</span><span class="agu-t2">– 5:45 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">IN34A · Oral session · Moscone West, Room 2020</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285450" target="_blank" rel="noopener">Accelerating Scientific Discovery in Earth System Science with Agentic AI</a>
+    <p class="agu-conv">Convened by Huiqi Wang and Trevor Keenan with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Accelerating Scientific Discovery in Earth System Science with Agentic AI" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-talk" data-start="2026-12-09T16:41" data-end="2026-12-09T16:53"
+  data-cal-title="Talk: DeepEarth Autoresearch: Accelerating Scientific Discovery of Earth System AI Foundation Models (Lance Legel)" data-cal-loc="Moscone West, Room 2020, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2068087" data-cal-code="IN34A-03">
+  <div class="agu-time"><span class="agu-t1">4:41 pm</span><span class="agu-t2">– 4:53 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Talk</span><span class="agu-code">IN34A-03</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2068087" target="_blank" rel="noopener">DeepEarth Autoresearch: Accelerating Scientific Discovery of Earth System AI Foundation Models</a>
+    <p class="agu-note-line">In IN34A, one of the sessions we are convening</p>
+    <div class="agu-who"><img class="agu-avatar" src="images/people/Lance.jpeg" alt="" loading="lazy" width="40" height="40"><span><strong>Lance Legel</strong><br><span class="agu-where">Moscone West, Room 2020</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: DeepEarth Autoresearch: Accelerating Scientific Discovery of Earth System AI Foundation Models" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+</section>
+<section class="agu-day" id="agu-thu" data-day="2026-12-10">
+  <h4 class="agu-dayhead">Thursday 10 December <span class="agu-daycount">3 presentations</span></h4>
+  
+<article class="agu-item agu-session" data-start="2026-12-10T08:30" data-end="2026-12-10T12:00"
+  data-cal-title="Session: Surface-Atmosphere Interactions: Flux Data Synthesis Enabled by the New FLUXNET Data System (Posters)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/281409" data-cal-code="B41O">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Session we convene</span><span class="agu-code">B41O · Posters · Poster Hall, Moscone South (Hall ABC)</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/281409" target="_blank" rel="noopener">Surface-Atmosphere Interactions: Flux Data Synthesis Enabled by the New FLUXNET Data System</a>
+    <p class="agu-conv">Convened by Kyle Delwiche with colleagues</p>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Surface-Atmosphere Interactions: Flux Data Synthesis Enabled by the New FLUXNET Data System" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-talk" data-start="2026-12-10T14:45" data-end="2026-12-10T14:55"
+  data-cal-title="Talk: Long-term biomass growth unimpeded by short-term photosynthetic decoupling (Ngoc Nguyen)" data-cal-loc="Moscone West, Room 3009, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2083574" data-cal-code="B43A-04">
+  <div class="agu-time"><span class="agu-t1">2:45 pm</span><span class="agu-t2">– 2:55 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Talk</span><span class="agu-code">B43A-04</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2083574" target="_blank" rel="noopener">Long-term biomass growth unimpeded by short-term photosynthetic decoupling</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/ngocNguyen.jpg" alt="" loading="lazy" width="40" height="40"><span><strong>Ngoc Nguyen</strong><br><span class="agu-where">Moscone West, Room 3009</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Long-term biomass growth unimpeded by short-term photosynthetic decoupling" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-talk" data-start="2026-12-10T15:05" data-end="2026-12-10T15:15"
+  data-cal-title="Talk: Plausible futures for the global land carbon sink (Trevor Keenan)" data-cal-loc="Moscone West, Room 3009, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2067723" data-cal-code="B43A-06">
+  <div class="agu-time"><span class="agu-t1">3:05 pm</span><span class="agu-t2">– 3:15 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Talk</span><span class="agu-pill agu-invited">Invited</span><span class="agu-code">B43A-06</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2067723" target="_blank" rel="noopener">Plausible futures for the global land carbon sink</a>
+    <p class="agu-note-line">Same session and room as Ngoc&#x27;s talk, 20 minutes later</p>
+    <div class="agu-who"><img class="agu-avatar" src="images/people/TrevorKeenan2.jpg" alt="" loading="lazy" width="40" height="40"><span><strong>Trevor Keenan</strong><br><span class="agu-where">Moscone West, Room 3009</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Plausible futures for the global land carbon sink" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-talk" data-start="2026-12-10T16:45" data-end="2026-12-10T16:50"
+  data-cal-title="Talk: Restoring California Delta wetlands to sequester carbon and reverse subsidence (Kyle Delwiche)" data-cal-loc="Moscone South, Room 153, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2089950" data-cal-code="SY44A-07">
+  <div class="agu-time"><span class="agu-t1">4:45 pm</span><span class="agu-t2">– 4:50 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Talk</span><span class="agu-code">SY44A-07</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2089950" target="_blank" rel="noopener">Restoring California Delta wetlands to sequester carbon and reverse subsidence</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/Kyle_Delwiche.jpeg" alt="" loading="lazy" width="40" height="40"><span><strong>Kyle Delwiche</strong><br><span class="agu-where">Moscone South, Room 153</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Restoring California Delta wetlands to sequester carbon and reverse subsidence" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+</section>
+<section class="agu-day" id="agu-fri" data-day="2026-12-11">
+  <h4 class="agu-dayhead">Friday 11 December <span class="agu-daycount">2 presentations</span></h4>
+  
+<article class="agu-item agu-talk" data-start="2026-12-11T08:30" data-end="2026-12-11T08:40"
+  data-cal-title="Talk: Agentic Scientific Synthesis through a Living FLUXNET Observatory (Trevor Keenan)" data-cal-loc="Moscone West, Room 3011, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2067708" data-cal-code="B51A-01">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 8:40 am</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Talk</span><span class="agu-pill agu-invited">Invited</span><span class="agu-code">B51A-01</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2067708" target="_blank" rel="noopener">Agentic Scientific Synthesis through a Living FLUXNET Observatory</a>
+    
+    <div class="agu-who"><img class="agu-avatar" src="images/people/TrevorKeenan2.jpg" alt="" loading="lazy" width="40" height="40"><span><strong>Trevor Keenan</strong><br><span class="agu-where">Moscone West, Room 3011</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Agentic Scientific Synthesis through a Living FLUXNET Observatory" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+<article class="agu-item agu-poster" data-start="2026-12-11T08:30" data-end="2026-12-11T12:00"
+  data-cal-title="Poster: Carbon and Water Fluxes over an Irrigated Vineyard under Recurring Heat Waves in North-Eastern Italy (Mira Shivani Sankar)" data-cal-loc="Poster Hall, Moscone South (Hall ABC), board 1796, San Francisco" data-cal-url="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2076120" data-cal-code="B51I-1796">
+  <div class="agu-time"><span class="agu-t1">8:30 am</span><span class="agu-t2">– 12:00 pm</span><span class="agu-status"></span></div>
+  <div class="agu-body">
+    <div class="agu-meta"><span class="agu-badge">Poster</span><span class="agu-code">B51I-1796</span></div>
+    <a class="agu-title" href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2076120" target="_blank" rel="noopener">Carbon and Water Fluxes over an Irrigated Vineyard under Recurring Heat Waves in North-Eastern Italy</a>
+    
+    <div class="agu-who"><span class="agu-avatar agu-initials" aria-hidden="true">MS</span><span><strong>Mira Shivani Sankar</strong><br><span class="agu-where">Poster Hall, Moscone South (Hall ABC), board 1796</span></span></div>
+  </div>
+  <button type="button" class="agu-cal" aria-label="Add to calendar: Carbon and Water Fluxes over an Irrigated Vineyard under Recurring Heat Waves in North-Eastern Italy" title="Add to calendar"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span>Add</span></button>
+</article>
+</section>
+
+  <section class="agu-block" id="agu-sessions">
+    <h4 class="agu-dayhead">Sessions we are convening</h4>
+    <div class="agu-sess-grid">
+<div class="agu-sess">
+  <p class="agu-sess-title">Accelerating Scientific Discovery in Earth System Science with Agentic AI</p>
+  <p class="agu-sess-conv">Conveners: Huiqi Wang (lead), Qing Zhu, Trevor Keenan, Forrest Hoffman and Jianing Fang</p>
+  <ul><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/279909" target="_blank" rel="noopener">IN31B</a> · Posters · Wed 9 Dec, 8:30 am–12:00 pm · Poster Hall, Moscone South (Hall ABC)</li><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285449" target="_blank" rel="noopener">IN33A</a> · Oral session · Wed 9 Dec, 2:15–3:45 pm · Moscone West, Room 2020</li><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285450" target="_blank" rel="noopener">IN34A</a> · Oral session · Wed 9 Dec, 4:15–5:45 pm · Moscone West, Room 2020</li></ul>
+</div>
+<div class="agu-sess">
+  <p class="agu-sess-title">Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research</p>
+  <p class="agu-sess-conv">Conveners: Yifan Cheng, Xiaodong Chen, Trevor Keenan and Ethan Gutmann</p>
+  <ul><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/280552" target="_blank" rel="noopener">IN21C</a> · Posters · Tue 8 Dec, 8:30 am–12:00 pm · Poster Hall, Moscone South (Hall ABC)</li><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/285454" target="_blank" rel="noopener">IN24A</a> · Oral session · Tue 8 Dec, 4:15–5:45 pm · Moscone West, Room 2020</li></ul>
+</div>
+<div class="agu-sess">
+  <p class="agu-sess-title">Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions</p>
+  <p class="agu-sess-conv">Conveners: Connor Nolan, Kimberly Novick, Trevor Keenan, Kyle Hemes and Xueyuan Gao</p>
+  <ul><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/283354" target="_blank" rel="noopener">GC11R</a> · Posters · Mon 7 Dec, 8:30 am–12:00 pm · Poster Hall, Moscone South (Hall ABC)</li><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/284243" target="_blank" rel="noopener">GC14B</a> · Oral session · Mon 7 Dec, 4:15–5:45 pm · Moscone West, Room 2008</li></ul>
+</div>
+<div class="agu-sess">
+  <p class="agu-sess-title">Surface-Atmosphere Interactions: Flux Data Synthesis Enabled by the New FLUXNET Data System</p>
+  <p class="agu-sess-conv">Conveners: Kyle Delwiche (lead), Kazuhito Ichii, Housen Chu, David Durden and Dario Papale</p>
+  <ul><li><a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Session/281409" target="_blank" rel="noopener">B41O</a> · Posters · Thu 10 Dec, 8:30 am–12:00 pm · Poster Hall, Moscone South (Hall ABC)</li></ul>
+</div></div>
+  </section>
+
+  <section class="agu-print-sess" aria-hidden="true">
+    <h4 class="agu-dayhead">Sessions we are convening</h4>
+    <p><b>Accelerating Scientific Discovery in Earth System Science with Agentic AI</b> · IN31B posters, Wed 8:30 am; IN33A oral, Wed 2:15 pm (West 2020); IN34A oral, Wed 4:15 pm (West 2020)</p><p><b>Agentic AI in Earth Science: From Productivity Gains to Paradigm Shifts in How We Conduct Research</b> · IN21C posters, Tue 8:30 am; IN24A oral, Tue 4:15 pm (West 2020)</p><p><b>Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Climate Solutions</b> · GC11R posters, Mon 8:30 am; GC14B oral, Mon 4:15 pm (West 2008)</p><p><b>Surface-Atmosphere Interactions: Flux Data Synthesis Enabled by the New FLUXNET Data System</b> · B41O posters, Thu 8:30 am</p>
+  </section>
+
+  <section class="agu-block agu-collab" id="agu-collab">
+    <h4 class="agu-dayhead">With our collaborators</h4>
+    <p class="agu-muted">Other AGU26 presentations our group has contributed to.</p>
+    <ul class="agu-collab-list"><li><span class="agu-collab-when">Mon 7 Dec, 8:30 am–12:00 pm</span> <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2085796" target="_blank" rel="noopener">Multi-Model Ensembles in Ecosystem Modeling: Challenges and Best Practices for Decision Making</a> <span class="agu-muted">Kaiyu Guan et al. · B11L-2432 · Poster Hall, Moscone South (Hall ABC)</span></li><li><span class="agu-collab-when">Mon 7 Dec, 2:15–5:45 pm</span> <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2072725" target="_blank" rel="noopener">Scaling ecosystem fluxes from sites to regions: assessing the representativeness of FLUXNET sites using a reconstruction-based framework</a> <span class="agu-muted">Qingguan Wu et al. · B13H-2451 · Poster Hall, Moscone South (Hall ABC)</span></li><li><span class="agu-collab-when">Wed 9 Dec, 8:30 am–12:00 pm</span> <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2085786" target="_blank" rel="noopener">Understanding Seasonal and Extreme Variability in Leaf Biochemical Traits Using a Differentiable Knowledge-Guided SCOPE Machine Learning Model</a> <span class="agu-muted">Casey Coutin, with Wantong Li · B31L-1960 · Poster Hall, Moscone South (Hall ABC)</span></li><li><span class="agu-collab-when">Wed 9 Dec, 5:17–5:27 pm</span> <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2078107" target="_blank" rel="noopener">Partition ecosystem autotrophic and heterotrophic respirations with knowledge-guided machine learning: multi-source training and independent validation across and beyond CONUS</a> <span class="agu-muted">Bailu Zhao et al. · B34C-07 · Moscone West, Room 3010</span></li><li><span class="agu-collab-when">Thu 10 Dec, 8:30 am–12:00 pm</span> <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2069139" target="_blank" rel="noopener">Woody drylands amplify ENSO-driven variability in the global carbon cycle</a> <span class="agu-muted">Yang Chen et al. · B41F-1966 · Poster Hall, Moscone South (Hall ABC)</span></li><li><span class="agu-collab-when">Fri 11 Dec, 8:30 am–12:00 pm</span> <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2077638" target="_blank" rel="noopener">ECO2Bench: A Benchmark for Machine-Learning Upscaling of Ecosystem Carbon Fluxes</a> <span class="agu-muted">Yilun Zhao et al., with lab alumni Maoya Bassiouni and Yanghui Kang · B51F-1694 · Poster Hall, Moscone South (Hall ABC)</span></li></ul>
+  </section>
+
+  <p class="agu-foot">All times are Pacific (PST). Titles link to the abstracts and sessions in the
+  <a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Home/0" target="_blank" rel="noopener">AGU26 online program</a>,
+  where you can add them to your meeting itinerary. Posters are in the Poster Hall, Moscone South (Hall ABC).</p>
+</div>
+
+<script>
+(function(){
+  var root=document.querySelector('.agu26'); if(!root) return;
+  var items=[].slice.call(root.querySelectorAll('.agu-item'));
+  function pad(n){return (n<10?'0':'')+n}
+  // Current time in Pacific as "YYYY-MM-DDTHH:MM"; ?now=2026-12-09T16:45 overrides for testing
+  function nowPT(){
+    var q=(location.search.match(/[?&]now=([0-9T:-]+)/)||[])[1]; if(q) return q;
+    try{
+      var p={};new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'})
+        .formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+      return p.year+'-'+p.month+'-'+p.day+'T'+p.hour+':'+p.minute;
+    }catch(e){return ''}
+  }
+  var now=nowPT(), today=now.slice(0,10);
+  var during=today>='2026-12-07'&&today<='2026-12-11';
+  if(during){
+    var chip=root.querySelector('.agu-daychip[data-day="'+today+'"]'); if(chip){chip.classList.add('agu-today');}
+    var nextStart=null, live=0;
+    items.forEach(function(el){
+      var s=el.getAttribute('data-start'), t=el.getAttribute('data-end'), st=el.querySelector('.agu-status');
+      if(s<=now&&now<t){el.classList.add('agu-live');st.textContent='Happening now';live++;}
+      else if(t<=now&&s.slice(0,10)===today){el.classList.add('agu-past');}
+      else if(s>now&&(!nextStart||s<nextStart)){nextStart=s;}
+    });
+    if(nextStart){items.forEach(function(el){if(el.getAttribute('data-start')===nextStart&&!el.classList.contains('agu-live')){el.classList.add('agu-next');el.querySelector('.agu-status').textContent='Up next';}});}
+    var bar=document.getElementById('agu-nowbar');
+    if(bar){
+      var first=root.querySelector('.agu-live')||root.querySelector('.agu-next');
+      bar.innerHTML=(live?'<b>'+live+' of our sessions or presentations happening now.</b> ':'')+(first?'<a href="#" id="agu-jump">Jump to '+(live?'what is on now':'what is up next')+'</a>':'');
+      if(first){bar.hidden=false;document.getElementById('agu-jump').addEventListener('click',function(ev){ev.preventDefault();first.scrollIntoView({behavior:'smooth',block:'center'});});}
+    }
+  }
+  // Calendar (.ics) export; PST is UTC-8 throughout the meeting
+  function utc(local){var d=local.split('T')[0].split('-'),t=local.split('T')[1].split(':');
+    var x=new Date(Date.UTC(+d[0],+d[1]-1,+d[2],+t[0]+8,+t[1]));
+    return x.getUTCFullYear()+pad(x.getUTCMonth()+1)+pad(x.getUTCDate())+'T'+pad(x.getUTCHours())+pad(x.getUTCMinutes())+'00Z';}
+  function esc(s){return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\r?\n/g,'\\n');}
+  function fold(line){var out=[];while(line.length>74){out.push(line.slice(0,74));line=' '+line.slice(74);}out.push(line);return out.join('\r\n');}
+  function vevent(el){
+    var stamp=utc(nowPT()||'2026-12-03T12:00');
+    return ['BEGIN:VEVENT','UID:'+el.getAttribute('data-cal-code')+'-'+el.getAttribute('data-start').replace(/[^0-9]/g,'')+'@keenangroup.info',
+      'DTSTAMP:'+stamp,'DTSTART:'+utc(el.getAttribute('data-start')),'DTEND:'+utc(el.getAttribute('data-end')),
+      'SUMMARY:'+esc('AGU26 '+el.getAttribute('data-cal-title')),'LOCATION:'+esc(el.getAttribute('data-cal-loc')),
+      'DESCRIPTION:'+esc(el.getAttribute('data-cal-code')+'\n'+el.getAttribute('data-cal-url')+'\nFull Q.E.D. Lab schedule: https://www.keenangroup.info/agu26.html'),
+      'URL:'+el.getAttribute('data-cal-url'),'END:VEVENT'].map(fold).join('\r\n');
+  }
+  function download(evs,name){
+    var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Keenan Group//AGU26//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Q.E.D. Lab at AGU26'].concat(evs,['END:VCALENDAR']).join('\r\n');
+    var blob=new Blob([ics],{type:'text/calendar;charset=utf-8'}),a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},1500);
+  }
+  items.forEach(function(el){var b=el.querySelector('.agu-cal');if(b)b.addEventListener('click',function(){
+    download([vevent(el)],'AGU26-'+el.getAttribute('data-cal-code')+'.ics');});});
+  var all=document.getElementById('agu-ics-all');
+  if(all)all.addEventListener('click',function(){download(items.map(vevent),'QED-Lab-AGU26.ics');});
+  var share=document.getElementById('agu-share');
+  if(share&&navigator.share){share.hidden=false;share.addEventListener('click',function(){
+    navigator.share({title:'The Q.E.D. Lab at AGU26',url:'https://www.keenangroup.info/agu26.html'}).catch(function(){});});}
+})();
+</script>
+
+					<div class="clearer"></div>
+				</div><!-- End content -->
+				<div id="contentSidebar"></div><!-- Reserved space for placing sidebar inside main content area -->
+				<div class="clearer"></div>
+			</div><!-- End main content wrapper -->
+			
+			<div class="clearer"></div>
+			<div id="extraContainer5"></div>
+			<div class="clearer"></div>
+			<div id="extraContainer6"></div>
+			<div class="clearer"></div>
+		</div>
+		<div class="clearer"></div>
+		<div id="breadcrumbWrapper">
+			<div id="breadcrumbContainer"><!-- Start the breadcrumb wrapper -->
+				
+			</div><!-- End breadcrumb -->
+			<div class="clearer"></div>
+		</div>
+		<div class="clearer"></div>
+		<div id="EC7TopShadow"></div>
+		<div class="clearer"></div>
+		<div id="EC7Wrapper">
+			<div id="extraContainer7"></div>
+		</div>
+		<div class="clearer"></div>
+		<div id="EC7BottomShadow"></div>
+		<div class="clearer"></div>
+		<div id="footerSpacer"></div>
+		<div class="clearer"></div>
+		<div id="footerWrapper">
+			<div id="footerTopShadow"></div>
+			<div id="footer"><!-- Start Footer -->
+			      <a rel="license" 
+			         property="https://creativecommons.org/ns#license" 
+         			href="https://creativecommons.org/publicdomain/zero/1.0/"><img src="./images/cc-zero.svg" alt="CC0"/></a> 
+
+			</div><!-- End Footer -->
+			<div id="footerBottomShadow"></div>
+		</div>
+	</div><!-- End container -->
+	</body>
+	<script>
+
+$qube(function(){ $qube('#mobileMenuTab').html(mobileMenuTab); });
+
+if ( $qube('#mobileMenuTabWrapper').is(':visible') ) { qube.themeFunctions.mobileMenu(); qube.themeFunctions.resetMainMenuColors(); }
+
+qube.themeFunctions.on_resize(function(){ 
+
+if( $qube(window).width() < 481 && !$qube('#mobileMenuTab').hasClass('activated') ) { qube.themeFunctions.mobileMenu(); }
+
+qube.themeFunctions.resetMainMenuColors();
+
+});
+
+</script>
+	<!--[if lte IE 8]>
+	<style type="text/css"> .headerImage, #contentWrapper, #breadcrumbContainer ul, #extraContainer4, #extraContainer5, #extraContainer6, blockquote, .standout { position: relative; behavior: url(rw_common/themes/Qube/scripts/PIE.htc); } </style>
+	<![endif]-->
+</html>
