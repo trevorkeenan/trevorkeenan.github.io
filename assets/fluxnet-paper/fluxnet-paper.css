@@ -401,8 +401,46 @@
 	border-top: 1px solid var(--fxp-hairline);
 }
 
-.fxp-networks-head .fxp-legend {
+.fxp-group-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 4px 16px;
+	margin-top: 12px;
+}
+
+.fxp-group-head .fxp-legend {
 	margin: 0;
+}
+
+.fxp-group-title {
+	margin: 0;
+	color: var(--fxp-muted);
+	font-size: 0.78em;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+/* Contributing-team rows share the network rows' layout but are not buttons
+   (buttons are border-box by default; a div needs it set to match their width). */
+.fxp-net.fxp-team,
+.fxp-net.fxp-team:hover {
+	box-sizing: border-box;
+	background: none;
+	cursor: default;
+}
+
+.fxp-teams-note {
+	margin-top: 4px !important;
+	padding: 0 8px;
+	font-size: 0.8em;
+	color: var(--fxp-muted);
+}
+
+.fxp-table-view .fxp-table-scroll + .fxp-table-scroll {
+	margin-top: 14px;
 }
 
 .fxp-networks {

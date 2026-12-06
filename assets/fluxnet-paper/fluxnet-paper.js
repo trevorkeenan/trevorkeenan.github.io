@@ -11,7 +11,16 @@
 	var PROGRESS_URL = "assets/fluxnet-paper/progress.js";
 	var REFRESH_GAP_MS = 5 * 60 * 1000;
 	var COORDINATION_EMAIL = "fluxnet_coordination@berkeley.edu";
-	var EXTRA_AUTHORS = "10–20";
+
+	/* Teams other than site teams. These counts are typed in by hand, not taken from progress.js:
+	   when they change, edit them and TEAMS_AS_OF, then bump fluxnet-paper.js?v= in the HTML. */
+	var TEAMS_AS_OF = "6 December 2026";
+	var TEAMS = [
+		{ name: "Data Processing Team", nominated: 37, confirmed: 37 },
+		{ name: "Site Data Support Team", nominated: 15, confirmed: 0 },
+		{ name: "Writing Team", nominated: 14, confirmed: 0 },
+		{ name: "Figures Team", nominated: 14, confirmed: 14 }
+	];
 	var MAP_LATITUDES = [-58, 84]; // crops Antarctica and the high Arctic, where there are no sites
 
 	var root = document.querySelector(".fxp");
@@ -170,7 +179,8 @@
 
 		document.getElementById("fxp-about-places").textContent = "The " + fmt(t.places) +
 			" co-author slots add up each site's allocation from the table above. The paper will also include " +
-			EXTRA_AUTHORS + " authors from the data-processing and writing teams.";
+			"authors from the contributing teams shown under Progress by group. A person can belong to a site team " +
+			"and to a contributing team, so the two counts can overlap.";
 
 		var territories = DATA.territories || [];
 		document.getElementById("fxp-about-countries").textContent = territories.length
@@ -229,6 +239,43 @@
 		tableHost.appendChild(dataTable(
 			["Network", "Sites", "Co-author slots", "Invited", "Nominated"],
 			DATA.networks.map(function (n) { return [n.name, n.sites, n.places, n.invited, n.nominated]; })
+		));
+	}
+
+	/* Contributing teams: people nominated to each team, and how many have confirmed their details.
+	   Not tied to the map, so these rows are not buttons. */
+	function renderTeams() {
+		var host = document.getElementById("fxp-teams");
+		host.textContent = "";
+		TEAMS.forEach(function (team) {
+			var row = el("div", "fxp-net fxp-team");
+
+			var name = el("span", "fxp-net-name");
+			name.appendChild(el("strong", null, team.name));
+			name.appendChild(el("span", null, fmt(team.nominated) + " nominated"));
+
+			var bar = el("span", "fxp-net-bar");
+			bar.setAttribute("aria-hidden", "true");
+			fillStages(bar, team.confirmed, team.nominated, team.nominated);
+
+			var waiting = team.nominated - team.confirmed;
+			var value = el("span", "fxp-net-value");
+			value.appendChild(el("span", null, fmt(team.confirmed) + " of " + fmt(team.nominated) + " confirmed"));
+			value.appendChild(el("span", "fxp-net-sub", waiting <= 0 ? "all confirmed" :
+				team.confirmed ? fmt(waiting) + " awaiting" : "awaiting confirmation"));
+
+			row.appendChild(name);
+			row.appendChild(bar);
+			row.appendChild(value);
+			host.appendChild(row);
+		});
+		document.getElementById("fxp-teams-note").textContent = "Contributing-team counts as of " + TEAMS_AS_OF + ".";
+
+		var tableHost = document.getElementById("fxp-team-table");
+		tableHost.textContent = "";
+		tableHost.appendChild(dataTable(
+			["Contributing team", "Nominated", "Confirmed"],
+			TEAMS.map(function (team) { return [team.name, team.nominated, team.confirmed]; })
 		));
 	}
 
@@ -666,6 +713,7 @@
 		readColors();
 		renderTotals();
 		renderNetworks();
+		renderTeams();
 		renderRubric();
 		renderSites();
 		renderNotes();

@@ -32,7 +32,8 @@
 
 		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/sidebar/hide.css" />
 		<link rel="stylesheet" type="text/css" media="screen" href="stylesheets/data.css" />
-		<link rel="stylesheet" type="text/css" media="all" href="assets/fluxnet-paper/fluxnet-paper.css" />
+		<!-- Bump ?v= whenever fluxnet-paper.css changes, as for fluxnet-paper.js below. -->
+		<link rel="stylesheet" type="text/css" media="all" href="assets/fluxnet-paper/fluxnet-paper.css?v=2" />
 
 		<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
 		<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" defer></script>
@@ -41,7 +42,7 @@
 		     This copy may come from the browser's cache; fluxnet-paper.js then checks the server for a newer one. -->
 		<script src="assets/fluxnet-paper/progress.js" charset="utf-8" defer></script>
 		<!-- Bump ?v= whenever fluxnet-paper.js changes, so visitors don't run a cached older copy. -->
-		<script src="assets/fluxnet-paper/fluxnet-paper.js?v=3" charset="utf-8" defer></script>
+		<script src="assets/fluxnet-paper/fluxnet-paper.js?v=4" charset="utf-8" defer></script>
 		<!-- Google tag, loaded only on the live site so local previews are not counted. -->
 		<script>
 			if (window.location.hostname === "www.keenangroup.info") {
@@ -217,7 +218,10 @@
 		<p class="fxp-map-status" id="fxp-map-status" aria-live="polite"></p>
 
 		<div class="fxp-networks-head">
-			<h4 class="fxp-subtitle">Progress by network</h4>
+			<h4 class="fxp-subtitle">Progress by group</h4>
+		</div>
+		<div class="fxp-group-head">
+			<h5 class="fxp-group-title">Site teams, by regional network</h5>
 			<div class="fxp-legend" aria-hidden="true">
 				<span class="fxp-key"><span class="fxp-key-box fxp-key-nominated"></span>Team nominated</span>
 				<span class="fxp-key"><span class="fxp-key-box fxp-key-invited"></span>Invited, awaiting nomination</span>
@@ -225,9 +229,19 @@
 			</div>
 		</div>
 		<div class="fxp-networks" id="fxp-networks"></div>
+		<div class="fxp-group-head">
+			<h5 class="fxp-group-title">Contributing teams</h5>
+			<div class="fxp-legend" aria-hidden="true">
+				<span class="fxp-key"><span class="fxp-key-box fxp-key-confirmed"></span>Confirmed their details</span>
+				<span class="fxp-key"><span class="fxp-key-box fxp-key-named"></span>Nominated, awaiting confirmation</span>
+			</div>
+		</div>
+		<div class="fxp-networks" id="fxp-teams"></div>
+		<p class="fxp-teams-note" id="fxp-teams-note"></p>
 		<details class="fxp-table-view">
 			<summary>View as table</summary>
 			<div class="fxp-table-scroll" id="fxp-network-table"></div>
+			<div class="fxp-table-scroll" id="fxp-team-table"></div>
 		</details>
 	</section>
 
@@ -284,7 +298,7 @@
 	<section class="fxp-about" aria-labelledby="fxp-about-title">
 		<h3 id="fxp-about-title">About these numbers</h3>
 		<ul id="fxp-about-list">
-			<li>To respect co-authors' privacy, this page shows no names. Progress is reported for regional networks, never for individual sites.</li>
+			<li>To respect co-authors' privacy, this page shows no names. Progress is reported for regional networks and contributing teams, never for individual sites or people.</li>
 			<li>Each co-author counts once, even when more than one site names them. Confirming means checking one's name, affiliations and contact details. Before submission, every co-author will also see the full draft and author list and be asked to consent to inclusion.</li>
 			<li id="fxp-about-places"></li>
 			<li id="fxp-about-countries"></li>
